@@ -189,9 +189,11 @@
     </div>
 
     <footer>
-        &copy; 2026 Soaring Eagle Productions, LLC. All rights reserved. | <a href="index.html">Home</a> | <a href="privacy_policy.html">Privacy Policy</a>
+        &copy; <span id="current-year">2027</span> Soaring Eagle Productions, LLC. All rights reserved. | <a href="index.html">Home</a> | <a href="privacy_policy.html">Privacy Policy</a>
     </footer>
 </div>
-
+<script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>

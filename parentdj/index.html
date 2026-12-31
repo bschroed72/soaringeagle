@@ -20,7 +20,7 @@
         "name": "Soaring Eagle Productions, LLC"
       },
       "datePublished": "2026-01-01",
-      "dateModified": "2026-11-06"
+      "dateModified": "2026-12-31"
     }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -172,13 +172,6 @@
             color: var(--text-dim);
             max-width: 700px;
             margin: 0 auto 2.5rem;
-        }
-
-        .hero .hero-promo {
-            color: var(--text-dim);
-            font-size: 0.95rem;
-            margin: 1.15rem auto 0;
-            max-width: 640px;
         }
 
         .hero-screenshots {
@@ -596,7 +589,6 @@
             .badge { font-size: 0.8rem; padding: 5px 12px; }
             h1 { font-size: 1.9rem; margin-top: 0.75rem; margin-bottom: 0.75rem; }
             .hero p { font-size: 0.98rem; margin: 0 auto 1.25rem; }
-            .hero .hero-promo { font-size: 0.85rem; margin: 0.9rem auto 0; }
             .hero-screenshots {
                 flex-wrap: nowrap;
                 justify-content: flex-start;
@@ -659,8 +651,6 @@
                 </div>
             </nav>
 
-            <!-- <p>NOTE: Free access is temporarily disabled during app store review.  If you install and do not have free access, send the Device ID (from the Hamburger/Side menu) to support@soaringeagle.app and we will enable it.</p> -->
-
             <div class="hero">
                 <div class="badge">🔥 Ultimate Youth Sports Audio Soundboard</div>
                 <h1>Run Game Day Music Like a Pro DJ</h1>
@@ -673,7 +663,6 @@
                         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height: 72px; width: auto; margin: -12px -16px;" />
                     </a>
                 </div>
-                <p class="hero-promo"><strong>$9.99 one-time unlock starting Jan 1, 2027</strong>. Install and open by Dec 31 to keep ParentDJ Pro free on that device—no subscription, no credit card.</p>
                 <div class="hero-screenshots">
                     <div class="hero-screenshot-item">
                         <h3>Hockey/Lacrosse</h3>
@@ -803,8 +792,8 @@
         <div class="pro-section">
             <div class="pro-content">
                 <h2>Unlock ParentDJ Pro ($9.99 Lifetime)</h2>
-                <p>ParentDJ Pro is a one-time $9.99 purchase per device type. Buy it once for Android, once for iOS. No subscription, no renewal - your Pro stays Pro.</p>
-                <p style="color: var(--gold); font-size: 0.95rem; font-weight: 600; margin-top: 0.75rem;">ParentDJ Pro moves to a <B>$9.99 one-time purchase</B> per platform (iOS or Android) on Jan 1, 2027. Install and open by Dec 31 and Pro stays unlocked on that device—no renewal, no surprise bill. Because there are no ParentDJ accounts, this free unlock doesn't transfer to a new device or survive a full reinstall.</p>
+                <p>Free to download and try with 3 folder cards, 1 streaming card, 5 custom start times, and full Box sync.</p>
+                <p style="margin-top: 0.75rem;">ParentDJ Pro is an optional one-time $9.99 purchase per platform (iOS or Android) that unlocks unlimited cards, unlimited streaming tracks, and unlimited custom start times. No subscription, no renewal—your Pro stays Pro.</p>
             </div>
         </div>
     </section>
@@ -841,7 +830,7 @@
     <footer>
         <div class="container footer-content">
             <div>
-                <p>&copy; 2026 Soaring Eagle Apps / ParentDJ. All rights reserved.</p>
+                <p>&copy; <span id="current-year">2027</span> Soaring Eagle Productions, LLC. All rights reserved.</p>
             </div>
             <div class="footer-links">
                 <a href="faq.html">FAQ</a>
@@ -865,6 +854,11 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+
             const navToggle = document.getElementById('navToggle');
             const navLinks = document.getElementById('navLinks');
             if (navToggle && navLinks) {
